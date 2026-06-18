@@ -72,6 +72,20 @@
           "type": "python"
         }
       ]
+    },
+    {
+      "id": "sorting-searching-algorithms",
+      "title": "Sorting & Searching Algorithms",
+      "description": "Implement bubble sort, merge sort, and binary search from scratch, then benchmark their performance to understand time complexity in practice.",
+      "path": "assignments/sorting-searching-algorithms",
+      "dueDate": "2026-06-25",
+      "attachments": [
+        {
+          "name": "Starter Code",
+          "file": "starter-code.py",
+          "type": "python"
+        }
+      ]
     }
   ]
 }
